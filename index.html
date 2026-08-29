@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Online Keren - Belanja Mudah & Cepat</title>
+    <!-- Menghubungkan ke file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVIGASI / HEADER -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">TokoBerwarna</a>
+            <nav class="nav-menu">
+                <a href="#">Home</a>
+                <a href="#produk">Produk</a>
+                <a href="#kontak">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO BANNER -->
+    <section class="hero">
+        <h1>Selamat Datang di Toko Kami</h1>
+        <p>Temukan produk terbaik dengan harga terjangkau dan kualitas nomor satu!</p>
+    </section>
+
+    <!-- CONTAINER UTAMA -->
+    <main class="main-container" id="produk">
+        <h2 class="section-title">Produk Terbaru Kami</h2>
+        
+        <!-- GRID PRODUK -->
+        <div class="product-grid">
+            
+            <!-- Produk 1 -->
+            <div class="product-card">
+                <div class="product-image">Foto Produk 1 (250x250)</div>
+                <div class="product-info">
+                    <div>
+                        <h3 class="product-name">Sepatu Sneakers Kasual</h3>
+                        <p class="product-desc">Sepatu nyaman dipakai harian dengan bahan mesh yang bersirkulasi udara baik.</p>
+                    </div>
+                    <div>
+                        <div class="product-price">Rp 250.000</div>
+                        <button class="btn-buy" onclick="kirimWA('Sepatu Sneakers Kasual', 'Rp 250.000')">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 2 -->
+            <div class="product-card">
+                <div class="product-image">Foto Produk 2 (250x250)</div>
+                <div class="product-info">
+                    <div>
+                        <h3 class="product-name">Kemeja Flanel Premium</h3>
+                        <p class="product-desc">Bahan katun flanel tebal, halus, dan tidak panas cocok untuk style formal atau santai.</p>
+                    </div>
+                    <div>
+                        <div class="product-price">Rp 175.000</div>
+                        <button class="btn-buy" onclick="kirimWA('Kemeja Flanel Premium', 'Rp 175.000')">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 3 -->
+            <div class="product-card">
+                <div class="product-image">Foto Produk 3 (250x250)</div>
+                <div class="product-info">
+                    <div>
+                        <h3 class="product-name">Tas Ransel Waterproof</h3>
+                        <p class="product-desc">Dilengkapi slot laptop hingga 15 inci dan material anti air menjaga barang tetap aman.</p>
+                    </div>
+                    <div>
+                        <div class="product-price">Rp 320.000</div>
+                        <button class="btn-buy" onclick="kirimWA('Tas Ransel Waterproof', 'Rp 320.000')">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 4 -->
+            <div class="product-card">
+                <div class="product-image">Foto Produk 4 (250x250)</div>
+                <div class="product-info">
+                    <div>
+                        <h3 class="product-name">Jam Tangan Minimalis</h3>
+                        <p class="product-desc">Desain elegan dengan strap kulit asli dan ketahanan air hingga kedalaman 30 meter.</p>
+                    </div>
+                    <div>
+                        <div class="product-price">Rp 450.000</div>
+                        <button class="btn-buy" onclick="kirimWA('Jam Tangan Minimalis', 'Rp 450.000')">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER / INFO KONTAK -->
+    <footer id="kontak">
+        <p>&copy; 2026 TokoBerwarna. All Rights Reserved.</p>
+        <p>Hubungi kami melalui WhatsApp jika ada kendala sistem.</p>
+    </footer>
+
+    <!-- Menghubungkan ke file JavaScript eksternal -->
+    <script src="script.js"></script>
+
+</body>
+</html>
